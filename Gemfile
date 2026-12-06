@@ -7,4 +7,4 @@ gem "sass-embedded", "1.108.2" # avoids deprecation errors
 gem "just-the-docs", "0.12.0" # pinned to the current release
 # gem "just-the-docs"        # always download the latest release
 
-gem "psych", "~> 5.5.0" # needed for retire.rb, as the default is too old
+gem "psych", "~> 5.5.1" # needed for retire.rb, as the default is too old
