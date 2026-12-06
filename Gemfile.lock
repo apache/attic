@@ -8,7 +8,7 @@ GEM
     colorator (1.1.0)
     concurrent-ruby (1.3.7)
     csv (3.3.5)
-    date (3.5.1)
+    date (3.6.0)
     em-websocket (0.5.3)
       eventmachine (>= 0.12.9)
       http_parser.rb (~> 0)
@@ -71,7 +71,7 @@ GEM
     mercenary (0.4.0)
     pathutil (0.16.2)
       forwardable-extended (~> 2.6)
-    psych (5.5.0)
+    psych (5.5.1)
       date
       stringio
     public_suffix (7.1.0)
@@ -99,7 +99,7 @@ PLATFORMS
 DEPENDENCIES
   jekyll (~> 4.4.1)
   just-the-docs (= 0.12.0)
-  psych (~> 5.5.0)
+  psych (~> 5.5.1)
   sass-embedded (= 1.108.2)
 
 BUNDLED WITH
