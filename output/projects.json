@@ -1906,7 +1906,7 @@
     "established_date": "2022-06-15",
     "retirement_date": "2026-11-18",
     "attic_issue": "ATTIC-255",
-    "attic_date": null,
+    "attic_date": "2026-12-10",
     "attic_banner": true,
     "project_name": "InLong",
     "project_shortdesc": "A one-stop data integration framework that provides automatic, secure, and reliable data transmission capabilities.",
