@@ -1,0 +1,21 @@
+---
+established_date: 2019-09-18
+retirement_date: 2026-12-16
+attic_issue: ATTIC-256
+attic_date:
+attic_banner: true
+project_description: >-
+    Rya was a Big Data triple store that provided scalable storage, retrieval, and analysis of RDF data.
+board_resolution: true
+board_reports: true
+downloads: true
+source_repositories:
+-   type: Git
+mailing_lists:
+- dev
+- commits
+- notifications
+issue_trackers:
+-   type: JIRA
+wiki:
+    type: CWIKI
