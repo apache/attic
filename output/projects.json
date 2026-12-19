@@ -3954,6 +3954,51 @@
     "project_shortdesc": "Jini service oriented architecture",
     "project_type": "PMC"
   },
+  "rya": {
+    "established_date": "2019-09-18",
+    "retirement_date": "2026-12-16",
+    "attic_issue": "ATTIC-256",
+    "attic_date": null,
+    "attic_banner": true,
+    "project_description": "Rya was a Big Data triple store that provided scalable storage, retrieval, and analysis of RDF data.",
+    "board_resolution": true,
+    "board_reports": true,
+    "downloads": true,
+    "source_repositories": [
+      {
+        "type": "Git",
+        "path": "rya"
+      }
+    ],
+    "mailing_lists": [
+      "dev",
+      "commits",
+      "notifications"
+    ],
+    "issue_trackers": [
+      {
+        "type": "JIRA",
+        "keys": [
+          "RYA"
+        ]
+      }
+    ],
+    "wiki": {
+      "type": "CWIKI",
+      "keys": [
+        "RYA"
+      ]
+    },
+    "project_id": "rya",
+    "project_name": "Rya",
+    "project_name_lower": "rya",
+    "project_longname": "Rya",
+    "project_apachename": "Apache Rya",
+    "project_domain": "rya.apache.org",
+    "attic_issue_link": "https://issues.apache.org/jira/browse/ATTIC-256",
+    "project_shortdesc": "scalable storage, retrieval, and analysis of RDF data",
+    "project_type": "PMC"
+  },
   "sentry": {
     "established_date": "2016-03-16",
     "retirement_date": "2020-12-16",
